@@ -1,0 +1,81 @@
+## sticker
+POST http://localhost:3000/api/enviar-mensaje
+Content-Type: application/json
+
+{
+    "numero":"59176579661",
+    "mensaje":{
+        "type":"sticker",
+        "id" : "1039485748574857"
+        }
+    }
+
+###  texto
+POST http://localhost:3000/api/enviar-mensaje
+Content-Type: application/json
+
+{
+    "numero":"59176579661",
+    
+    "mensaje":{
+        "type":"text",
+        "body":"hola mundo desde mi api"
+        }
+    }
+    
+### imagen 
+POST http://localhost:3000/api/enviar-mensaje
+Content-Type: application/json
+
+{
+   
+    "numero":"59176579661",
+    
+    "mensaje":{
+        "type":"image",
+        "link":"https://definicion.com/wp-content/uploads/2022/09/imagen.jpg",
+        "caption":"hola mundoooo"
+        }
+    }
+
+###location 
+POST http://localhost:3000/api/enviar-mensaje
+Content-Type: application/json
+
+{
+    "numero":"59176579661",
+    "mensaje":{
+        "type":"location",
+        "latitude":-16.5267964,
+        "longitude":-68.1523104,
+        "name":"Ubicacion prueba",
+        "address":"direccion"
+        }
+    }
+
+###
+
+POST http://localhost:3000/api/enviar-mensaje
+Content-Type: application/json
+
+{
+    "numero":"59176579661",
+    "mensaje":{
+        "type":"buttons",
+        "body":"que tecnologia utilizas /n elige opcion",
+        "buttons":[
+            {"type":"reply","reply":{"id":1,"title":"backend"}},
+             {"type":"reply","reply":{"id":2,"title":"full"}},
+              {"type":"reply","reply":{"id":3,"title":"front"}}
+        ]
+        }
+    }
+
+
+
+
+
+ 
+    
+
+    
